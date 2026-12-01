@@ -10,10 +10,14 @@ namespace balatro_copy
     {
         private static void Main(string[] args)
         {
-            BasicCard card = new BasicCard(Value.Ace, Suit.Spades);
+            var deck = new Deck();
 
-            System.Console.WriteLine(card.Value);
-            System.Console.WriteLine(card.Suit);
+            Console.WriteLine($"Deck contains {deck.Cards.Count} cards:");
+
+            foreach (var card in deck.Cards)
+            {
+                Console.WriteLine($"{card.Value} of {card.Suit}");
+            }
         }
     }
 }

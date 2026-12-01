@@ -9,6 +9,8 @@ namespace balatro_copy
         private readonly List<BasicCard> cards = new();
         private readonly List<BasicCard> drawnCards = new();
 
+        public IReadOnlyList<BasicCard> Cards => cards;
+
        
         public Deck()
         {
